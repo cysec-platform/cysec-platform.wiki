@@ -11,4 +11,4 @@ The page shows a  list of all installed companies and their audit entries.
 
 ![Admin](images/admin/Admin.png)
 
-The admin page is only accessible if the credentials of a server admin are used, as this page is protected by the [AdminFilter](framework/api/filters).
+The admin page is only accessible if the credentials of a server admin are used, as this page is protected by the [AdminFilter](filters).
