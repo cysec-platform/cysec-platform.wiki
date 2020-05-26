@@ -14,9 +14,9 @@
 - Framework
   - [Overview](overview)
   - [API](api)
-    - [REST](api/rest)
-    - [Filters](api/filters)
-    - [Cache](api/cache)
+    - [REST](rest)
+    - [Filters](filters)
+    - [Cache](cache)
   - [App](app)
 
 ----
