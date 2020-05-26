@@ -9,6 +9,6 @@ http(s)://<instance>/admin
 
 The page shows a  list of all installed companies and their audit entries.
 
-![Admin](uploads/270b50b8e3081f12b044f3c23e0431d8/Admin.png)
+![Admin](images/admin/Admin.png)
 
 The admin page is only accessible if the credentials of a server admin are used, as this page is protected by the [AdminFilter](framework/api/filters).
