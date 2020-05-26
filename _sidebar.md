@@ -1,10 +1,10 @@
 ### [Home](home)
 
 - Setup
-  - [Installation](setup/installation)
-  - [Configuration](setup/configuration)
-  - [Internationalization](setup/i18n)
-  - [Replica](setup/replica)
+  - [Installation](installation)
+  - [Configuration](configuration)
+  - [Internationalization](i18n)
+  - [Replica](replica)
 - Usage
   - [Registration](usage/registration)
   - [Dashboard](usage/dashboard)
