@@ -6,18 +6,18 @@
   - [Internationalization](i18n)
   - [Replica](replica)
 - Usage
-  - [Registration](usage/registration)
-  - [Dashboard](usage/dashboard)
-  - [Coach](usage/coach)
-  - [Users](usage/users)
-  - [Admin](usage/admin)
+  - [Registration](registration)
+  - [Dashboard](dashboard)
+  - [Coach](coach)
+  - [Users](users)
+  - [Admin](admin)
 - Framework
-  - [Overview](framework/overview)
-  - [API](framework/api)
-    - [REST](framework/api/rest)
-    - [Filters](framework/api/filters)
-    - [Cache](framework/api/cache)
-  - [App](framework/app)
+  - [Overview](overview)
+  - [API](api)
+    - [REST](api/rest)
+    - [Filters](api/filters)
+    - [Cache](api/cache)
+  - [App](app)
 
 ----
 
