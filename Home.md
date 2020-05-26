@@ -8,7 +8,7 @@ The cysec platform is a web application to provide coaches. Coaches are smart qu
 
 First we take a look about the architecture of the Cysec platform.
 
-![cysec_architecture.svg](uploads/0a59f42f860d31200e023c7c8a99b571/cysec_architecture.svg)
+![cysec_architecture.svg](images/home/cysec_architecture.svg)
 
 The violet area represents the server machine itself. On a server machine, multiple instances (blue area) of the platform can be installed. Each instance contains some filters (red) and the API (backend, yellow) and App (Web application, green) of the platform.
 
