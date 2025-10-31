@@ -31,7 +31,7 @@ without first changing the interfaces of the bridge which would make it possibly
 
 The following diagram shows how the platform and the coaches interact:
 
-![Coach and Platform interaction](../images/platform-bridge-coach.drawio.png)
+![Coach and Platform interaction](images/platform-bridge-coach.drawio.png)
 
 ## CoachLibrary
 
