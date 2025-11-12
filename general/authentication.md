@@ -77,11 +77,11 @@ Open your browser and navigate to:
 
 Then click on `My company is not listed`.
 
-![Signup](uploads/a7b022d5144b65d96cbeffab7643b50b/Signup.png)
+![Signup](images/Signup.png)
 
 After that fill in your company data and click on `Sign Up`.
 
-![Register](uploads/feeb3be7951270de79fe460fd113bfce/Register.png)
+![Register](images/Register.png)
 
 After submitting, your company will be created with you as a company admin.
 
@@ -101,7 +101,7 @@ The below sequence diagram illustrates the components involved during a regular 
 the coach endpoint. Note that the actual authentication is more complex though this graphic should only provide a broad 
 overview of what happens.
 
-![Untitled__1_](auth-filter-flow.png)
+![Untitled__1_](images/auth-filter-flow.png)
 
 ```
 title Authentication sequence
@@ -149,7 +149,7 @@ Available filters are:
 
 An auth strategy defines how the credentials are extracted from a request and how they are validated.
 
-![filters.svg](filters.svg)
+![filters.svg](images/filters.svg)
 
 In the image above shows all filters:
 
