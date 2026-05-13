@@ -1,0 +1,57 @@
+# cysec-platform.wiki
+
+The GitHub wiki for the **CySec platform**. Pages are written in Markdown and
+rendered by GitHub.
+
+This README has no `.md` extension on purpose: GitHub wiki only renders files
+with a recognised markup extension, so without `.md` it isn't turned into a wiki
+page, and `generate_sidebar.py` skips it for the same reason.
+
+## Layout
+
+```
+Home.md              Entry page — what GitHub wiki shows by default.
+_Sidebar.md          Navigation, shown on every wiki page (auto-generated).
+generate_sidebar.py  Rebuilds _Sidebar.md (see below).
+.wikiignore          Paths the sidebar script should skip.
+README               This file.
+
+framework/           Implementation / contract details (API, frontend, JAXB, ...).
+general/             Conceptual primers (architecture, coaches, auth, ...).
+setup/               Operational guidance (install, configure, replica, ...).
+usage/               End-user flows (admin, coach UI, dashboard, ...).
+images/              Embedded images referenced from pages.
+uploads/             Legacy uploaded assets.
+```
+
+GitHub wiki **flattens all `.md` files into a single namespace** — links use
+just the page slug regardless of folder. So `[Frontend](frontend)` works the
+same whether the file sits at the root or under `framework/`. The folder
+structure only exists to group entries in the sidebar.
+
+## Sidebar generation
+
+`_Sidebar.md` is built by `generate_sidebar.py`. Run it from the wiki root
+whenever you add, remove, rename, or move a `.md` page:
+
+```
+python3 generate_sidebar.py
+```
+
+The script walks the folder tree, turns each folder into a sidebar section and
+each `.md` file into a link. Filenames are converted to display names by
+replacing `-` / `_` with spaces and title-casing the result, so
+`coach-interface.md` becomes "Coach Interface".
+
+### .wikiignore
+
+One pattern per line — matched against filenames or directory names. The repo
+currently excludes the asset folders:
+
+```
+uploads
+images
+```
+
+Files starting with `.` or `_` are skipped automatically, so the script does
+not list itself, `_Sidebar.md`, or hidden files.
