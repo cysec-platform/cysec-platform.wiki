@@ -3,7 +3,7 @@
 The backend of the Cysec Platform provides data management and handles the buissness logic.
 The backend is deployed together with the frontend as a war file, defined by the [pom](https://gitlab.fhnw.ch/SMESEC/questionnaire-platform/-/blob/master/cysec_backend/pom.xml) file.
 
-This means the backend is part of the web application and vica-versa. This documentation ddescribes the endpoints under `<instance>/api` and the related classes. For the sources of `<instance>/app` click [here](framework/app).
+This means the backend is part of the web application and vica-versa. This documentation ddescribes the endpoints under `<instance>/api` and the related classes. For the sources of `<instance>/app` click [here](framework/frontend).
 
 ## Config
 

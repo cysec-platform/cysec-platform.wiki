@@ -11,7 +11,7 @@ Following core components will be explained in separat pages:
 ```
 <instance>/api
 ```
-- [App](framework/app): Frontend of the platform. The frontend has the path:
+- [Frontend](framework/frontend): Frontend of the platform. The frontend has the path:
 ```
 <instance>/app
 ```

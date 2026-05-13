@@ -5,8 +5,8 @@
     * [Cache](cache)
     * [Rest](rest)
   * [Api](api)
-  * [App](app)
   * [Coach Interface](coach-interface)
+  * [Frontend](frontend)
   * [Overview](overview)
 * **General**
   * [Architecture](architecture)
