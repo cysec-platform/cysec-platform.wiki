@@ -62,7 +62,7 @@ Afterwards, run the gettext:merge goal to compile the files. This is also requir
 
 ## Controller
 Rest controller for every endpoint, business logic 
-The ApplicationConfig base class defines "api" as a prefix for all controllers. By default, a controller allows all requests. If a resource should be protected by one of the authentication strategies, use the @Secured annotation on the class. See more information about security on the [authentication sect](https://gitlab.fhnw.ch/SMESEC/questionnaire-platform/wikis/authfilter)
+The ApplicationConfig base class defines "api" as a prefix for all controllers. By default, a controller allows all requests. If a resource should be protected by one of the authentication strategies, use the @Secured annotation on the class. See more information about security on the [Authentication](authentication) page.
 
 ```
 @Secured
