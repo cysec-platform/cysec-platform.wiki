@@ -55,7 +55,3 @@ It can be used to create and edit users.
 There is an admin page.
 To view the admin page you need a special admin login.
 The admin page can be used to inspect the audit logs of a company.
-
-## Replication System
-
-TODO: Research and Document this
