@@ -37,13 +37,9 @@ There is a question type that allows free text entry for the answer.
 Another important question type that doesn't necessarily ask a question but merely displays an informative text to the user.
 This question type can be used to guide the user through the questionnaire or give additional context which might it make easier for the user to answer the questions.
 
-## Multi-tenant company system
+## Multi-tenancy
 
-The CySec Platform was conceived to be a multi-tenant software.
-One installation of the software can be used by multiple organisations.
-This concept is called "companies".
-Each company is completely separate from other companies.
-For example coaches and their progress are separate.
+The platform is multi-tenant at two levels (instances and companies) — see [Multi-tenancy](multi-tenancy).
 
 ## User Administration
 
