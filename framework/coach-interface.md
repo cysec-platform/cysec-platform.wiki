@@ -1,5 +1,7 @@
 # Coach interface
 
+> For a primer on what a coach is and how subcoaches work, see [Coaches](coaches).
+
 This page will explain what the interface between coaches and platform looks like.
 
 ## Introduction

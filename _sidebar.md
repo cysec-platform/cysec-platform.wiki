@@ -11,6 +11,7 @@
 * **General**
   * [Architecture](architecture)
   * [Authentication](authentication)
+  * [Coaches](coaches)
   * [Multi Tenancy](multi-tenancy)
   * [Tech Stack](tech-stack)
 * **Setup**
