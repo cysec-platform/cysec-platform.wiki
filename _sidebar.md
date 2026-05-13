@@ -8,6 +8,7 @@
   * [Coach Interface](coach-interface)
   * [Frontend](frontend)
   * [Jaxb](jaxb)
+  * [Metadata](metadata)
   * [Overview](overview)
 * **General**
   * [Architecture](architecture)
@@ -31,7 +32,6 @@
 * [Api Drafts](api-drafts)
 * [External Data Access](external-data-access)
 * [Home](Home)
-* [Metadata](metadata)
 * [Mvc](mvc)
 * [Servlet](servlet)
 * [Tomcat Error Pages](tomcat-error-pages)

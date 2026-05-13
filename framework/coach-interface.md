@@ -45,7 +45,7 @@ in the platform.
 On the other hand the interface also provides some methods that can be used by the platform to obtain information about
 the coach such as `getLastQuestion` or `getJspModel`.
 The implementation of the `CoachLibrary` interface can be arbitrarily complex.
-For example, in case the `CoachLibary` implementation was used to read out metadata fields on the answered question 
+For example, in case the `CoachLibary` implementation was used to read out metadata fields ([Metadata](metadata)) on the answered question 
 which contain code of a DSL specifically developed for encoding questionnaire logic.
 This specific coach contains a parser for the DSL and which is called in the `onResponseChange` hook.
 This all is to say that `CoachLibary` implementation can get complex and heavy, and it allows for very flexible coaches.

@@ -40,3 +40,4 @@ When in doubt, prefer adding rather than restructuring.
 
 - [Coach interface](coach-interface) — how the generated DTOs are used at runtime, including the JAXB unmarshal that happens when a coach is loaded into the cache.
 - [Coaches](coaches) — the conceptual picture of what a coach is and why the bridge sits between platform and coach.
+- [Metadata](metadata) — what the `<metadata>` blocks defined in this schema actually carry at runtime.
