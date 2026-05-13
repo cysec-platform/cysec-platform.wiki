@@ -27,7 +27,9 @@ The CySec platform and the CySec platform bridge are both being built using mave
 ## Serialization / Deserialization
 
 Coaches are encoded as XML files.
-To generate DTO classes, to serialize and to deserialize the project relies on the JAXB project.
+Domain DTOs (questionnaire, questions, answers, attachments) are generated from `questionnaire.xsd` at build time using JAXB.
+The generation is owned by the `cysec-platform-bridge` module so platform code and coach code share the same types.
+See [JAXB](jaxb) for the build wiring and the architectural rationale.
 
 ## Java Web Technologies
 

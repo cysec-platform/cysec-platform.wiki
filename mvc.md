@@ -1,11 +1,8 @@
 This page explains how the platform implements the MVC pattern.
 
 ## Model
-Cysec uses XML to model domain entities and generates java classes using JAXB. As both the platform and the coaches need the java classes, the platform holds the definition file and bindings in its resources folder.
 
-Generating classes should be part of the build process using the jaxb2:generate goal. This will create the code in target/generated-sources which is on the classpath.
-
-More about persistance of the model in the [Cache section](https://gitlab.fhnw.ch/SMESEC/questionnaire-platform/wikis/cache).
+The platform's domain types (questionnaire, questions, answers, …) are generated from an XSD using JAXB. See [JAXB](jaxb) for the schema location, the Maven wiring, and why the bridge module owns this. For persistence of the unmarshalled model see [Cache](cache).
 
 ## View
 Traditionally, Java web applications use JSP to render view templates. This project is no exception from the rule. Jersey doesn't support MVC out of the box thus, it needs the org.glassfish.jersey.ext.jersey-mvc-jsp dependency. The following two lines add the actual functionality to the application. Note that JSP_TEMPLATE_HOME is a static variable to "/WEB-INF/classes/templates".

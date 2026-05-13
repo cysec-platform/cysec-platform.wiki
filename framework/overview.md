@@ -23,5 +23,5 @@ The Cysec platform project contains two modules:
 - `cysec_backend`: Platform module.
   - `src/main/java/eu/smesec/platform`: Backend sources.
   - `src/main/webapp`: Frontend sources.
-- `cysec_bridge`: Shared module between [API](framework/api) and the [library framework](https://gitlab.fhnw.ch/SMESEC/coach_cruiser/-/wikis/library-framework-module). This module contains the all data structures, defined by the [xsd](https://gitlab.fhnw.ch/SMESEC/questionnaire-platform/-/blob/master/cysec_bridge/src/main/resources/questionnaire.xsd) and the [coach library interface](https://gitlab.fhnw.ch/SMESEC/questionnaire-platform/-/blob/master/cysec_bridge/src/main/java/eu/smesec/bridge/Library.java)
+- `cysec_bridge`: Shared module between [API](framework/api) and coach implementations. This module contains all data structures, defined by the [XSD and generated via JAXB](jaxb), and the [coach library interface](coach-interface).
 

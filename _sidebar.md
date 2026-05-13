@@ -7,6 +7,7 @@
   * [Api](api)
   * [Coach Interface](coach-interface)
   * [Frontend](frontend)
+  * [Jaxb](jaxb)
   * [Overview](overview)
 * **General**
   * [Architecture](architecture)
