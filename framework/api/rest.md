@@ -175,6 +175,35 @@ Response:
 
 Those values are set by each coach
 
+## Coach resources
+
+Coaches package assets — images, stylesheets, JSP fragments — alongside their questions inside the coach XML. The platform exposes a generic endpoint to fetch (or render) those assets from a running instance:
+
+Request:
+```
+GET <context>/api/rest/resources/<coachId>/<libraryId>/<path>
+```
+
+- `<coachId>` is the id of the coach the asset belongs to.
+- `<libraryId>` is the fully qualified class name of that coach's `CoachLibrary` (the value declared in the coach XML's `<library>` element).
+- `<path>` is the resource path relative to that library's resource root, and may contain multiple segments (e.g. `assets/images/logo.png`).
+
+The endpoint returns the asset bytes with a content type guessed from the file extension. As a special case, requests ending in `.jsp` are rendered server-side using the model returned by the coach's `CoachLibrary.getJspModel(...)` — this is how a coach can ship its own summary or detail pages.
+
+### The `[smesec_instance]` placeholder
+
+Question instructions often embed `<img>` tags or other links pointing back at coach resources, but the absolute URL depends on the webapp context path the platform is mounted at, which is configurable. The platform therefore substitutes the literal string `[smesec_instance]` in instruction text with the current context path at render time:
+
+```xml
+<instruction>
+  <text>
+    &lt;img src="[smesec_instance]/api/rest/resources/COACH_ID/LIBRARY_FQCN/assets/images/diagram.png"&gt;
+  </text>
+</instruction>
+```
+
+Use the placeholder rather than hard-coding a context (`/cysec/...`) so the same coach XML works on any instance regardless of how it is mounted.
+
 <!--
 ## SignUp
 ## Companies

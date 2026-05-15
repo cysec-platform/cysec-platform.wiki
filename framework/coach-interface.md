@@ -50,6 +50,19 @@ which contain code of a DSL specifically developed for encoding questionnaire lo
 This specific coach contains a parser for the DSL and which is called in the `onResponseChange` hook.
 This all is to say that `CoachLibary` implementation can get complex and heavy, and it allows for very flexible coaches.
 
+### Lifecycle hooks
+
+The bridge defines four lifecycle hooks the platform calls at well-defined moments:
+
+| Hook | When the platform calls it |
+|---|---|
+| `onBegin(FQCN)` | Once, when a new coach instance is created. Typically seeds default metadata (badges, scores, …). |
+| `onResume(qid, FQCN)` | Whenever the user navigates back into an existing coach instance. Replays saved answers through `onResponseChange` so the coach can rebuild its state. |
+| `onResponseChange(Question, Answer, FQCN)` | Every time an answer is submitted or changed. Where most coach behaviour (scoring, visibility toggles, recommendation updates) actually runs. |
+| `onRemove(FQCN)` | Just before a coach or subcoach instance is deleted. |
+
+Each hook except `onRemove` returns a `List<Command>` — instructions the platform executes against the frontend on its way back to the client (see the `Commands` enum in the bridge).
+
 ## ILibCal
 
 ILibCal is the main interface in the platform bridge that can be used by coaches to access information of the platform.
